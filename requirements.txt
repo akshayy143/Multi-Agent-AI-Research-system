@@ -1,0 +1,43 @@
+# Core LangChain / LCEL
+langchain
+langchain-core
+langchain-community
+
+# Multi-agent orchestration and ReAct agents
+langgraph
+
+# Mistral AI integration
+langchain-mistralai
+mistralai
+
+# Tavily search integration
+langchain-tavily
+tavily-python
+rich
+# Web scraping / parsing
+beautifulsoup4
+lxml
+html5lib
+requests
+httpx
+streamlit
+
+# Environment variables and configuration
+python-dotenv
+pydantic
+pydantic-settings
+
+# Data validation, retries, async support
+tenacity
+aiohttp
+
+# Tokenization utilities, useful for context management
+tiktoken
+
+# Logging and observability (optional but strongly recommended)
+langsmith
+
+# Development utilities
+ipykernel
+pytest
+ruff
